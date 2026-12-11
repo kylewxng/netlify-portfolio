@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Kyle Wong"
+  site-url: https://kylewong.netlify.app
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: projects.qmd
+        text: Projects
+      - href: resume.qmd
+        text: Resume
+    right:
+      - icon: github
+        href: https://github.com/kylewxng
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/kylewxng/
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:kylewxng06@gmail.com
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Kyle Wong"
+    right: "Built with [Quarto](https://quarto.org) · Hosted on Netlify"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    page-layout: article

@@ -1,0 +1,50 @@
+---
+title: "About Me"
+---
+
+I'm a **Statistics and Data Science** major with a **Data Science Engineering** minor at **UCLA** (expected 2027). I transferred to UCLA from community college, which is what inspired me to build TransferMate.
+
+I've played basketball my whole life, and that's how I got into data: my first projects were models predicting NBA player stats. Today I'm focused on data science and machine learning, and I'm looking for **2027 internships and new grad roles** in data science, ML, and analytics.
+
+## Education
+
+::: {.exp}
+[University of California, Los Angeles (UCLA)]{.role}  
+[B.S. Statistics and Data Science · Minor in Data Science Engineering · Expected 2027]{.meta}
+:::
+
+## Experience
+
+::: {.exp}
+[Data Science Intern · Pacific Life]{.role}  
+[2026]{.meta}
+
+Built AI and analytics tools for the fraud team.
+:::
+
+::: {.exp}
+[Machine Learning Engineer Intern · Skinterest Tech]{.role}  
+[Break Through Tech AI Fellowship]{.meta}
+
+NLP client project for a skincare startup, alongside a Cornell Tech machine learning course.
+:::
+
+::: {.exp}
+[Undergraduate Researcher · Trustworthy AI Lab at UCLA]{.role}
+
+Leading frontend development for an AI agent tool.
+:::
+
+::: {.exp}
+[Frontend Developer · Creative Labs]{.role}
+
+Frontend development for an AI-powered event recommendation app.
+:::
+
+## Contact
+
+I'd love to connect about data science and ML roles.
+
+- **Email:** [kylewxng06@gmail.com](mailto:kylewxng06@gmail.com)
+- **LinkedIn:** [linkedin.com/in/kylewxng](https://www.linkedin.com/in/kylewxng/)
+- **GitHub:** [github.com/kylewxng](https://github.com/kylewxng)

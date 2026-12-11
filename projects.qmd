@@ -1,0 +1,51 @@
+---
+title: "Projects"
+---
+
+::: {.card-grid}
+
+::: {.proj-card}
+### Courtex
+[RAG]{.tag} [LLMs]{.tag} [pgvector]{.tag} [FastAPI]{.tag} [React + D3]{.tag}
+
+A natural-language interface for 2024-25 NBA shot data. Questions are embedded with sentence-transformers, matched against plays in Supabase pgvector, and passed to Llama 3.3 70B (Groq) for a written breakdown. A separate retrieval path pulls made and missed shots for a D3 shot chart. The backend is FastAPI on AWS Lambda; the frontend is React on Vercel.
+
+::: {.links}
+[Live demo →](https://courtex.vercel.app) [Code](https://github.com/kylewxng/courtex)
+:::
+:::
+
+::: {.proj-card}
+### HoopsPredictor
+[XGBoost]{.tag} [Feature Engineering]{.tag} [Streamlit]{.tag}
+
+Predicts NBA player points, rebounds, and assists for upcoming games. Uses XGBoost regressors tuned with GridSearchCV on 1,600+ games from the 2024-25 season, with 16+ features (rolling averages, matchup history, rest days, home/away, opponent defense) and time-aware validation. MAE: ~4.6 PTS, ~1.9 REB, ~1.3 AST, about 20–35% better than season-average baselines.
+
+::: {.links}
+[Live app →](https://hoopspredictor.streamlit.app/) [Code](https://github.com/kylewxng/HoopsPredictor)
+:::
+:::
+
+::: {.proj-card}
+### TransferMate
+[React]{.tag} [Firebase]{.tag} [Tailwind]{.tag}
+
+A web app that helps California community college students navigate UC transfer. It tracks IGETC and UC 7-course pattern progress, GPA, and major prep across UC campuses through a personalized dashboard. Built with React, Firebase Auth/Firestore, and Tailwind.
+
+::: {.links}
+[Code](https://github.com/kylewxng/TransferMate)
+:::
+:::
+
+::: {.proj-card}
+### Scenetic
+[AI]{.tag} [Recommendations]{.tag} [Frontend]{.tag}
+
+An AI-powered event recommendation app that helps users discover events that match their interests.
+
+::: {.links}
+[Code](https://github.com/kylewxng/Scenetic)
+:::
+:::
+
+:::

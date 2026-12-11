@@ -1,0 +1,7 @@
+---
+title: "Resume"
+---
+
+[Download PDF](files/Kyle_Wong_Resume.pdf){.btn .btn-primary}
+
+<iframe src="files/Kyle_Wong_Resume.pdf" width="100%" height="900px" style="border:1px solid #e5e7eb;border-radius:8px;margin-top:1rem;"></iframe>

@@ -1,0 +1,4 @@
+# The site is pre-rendered by Quarto into _site/ (run `quarto render`), so Netlify just serves it.
+[build]
+  publish = "_site"
+  command = ""

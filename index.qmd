@@ -1,0 +1,60 @@
+---
+title: ""
+pagetitle: "Kyle Wong"
+---
+
+::: {.hero}
+![](images/profile.jpg){fig-alt="Photo of Kyle Wong"}
+
+::: {}
+# Hi, I'm Kyle Wong
+
+[Statistics & Data Science @ UCLA · Aspiring Data Scientist / ML Engineer]{.tagline}
+
+I build data products and ML-powered apps, from fraud analytics tools to NBA prediction models. I'm a Statistics and Data Science major (Data Science Engineering minor) at UCLA, graduating in 2027, and a former **Data Science Intern at Pacific Life**.
+
+::: {.btn-row}
+[View Projects](projects.qmd){.btn .btn-primary}
+[Resume](resume.qmd){.btn .btn-outline-primary}
+[GitHub](https://github.com/kylewxng){.btn .btn-outline-primary}
+[Email Me](mailto:kylewxng06@gmail.com){.btn .btn-outline-primary}
+:::
+:::
+:::
+
+## Featured Projects
+
+::: {.card-grid}
+
+::: {.proj-card}
+### Courtex
+[RAG]{.tag} [LLMs]{.tag} [FastAPI]{.tag} [React + D3]{.tag}
+
+Ask a question about any 2024-25 NBA play in plain English and get a written breakdown plus a shot chart, powered by pgvector retrieval and Llama 3.3 70B.
+
+::: {.links}
+[Live demo →](https://courtex.vercel.app) [Code](https://github.com/kylewxng/courtex)
+:::
+:::
+
+::: {.proj-card}
+### HoopsPredictor
+[XGBoost]{.tag} [Time Series]{.tag} [Streamlit]{.tag}
+
+Predicts NBA player points, rebounds, and assists from 16+ engineered features, about 20–35% better than season-average baselines.
+
+::: {.links}
+[Live app →](https://hoopspredictor.streamlit.app/) [Code](https://github.com/kylewxng/HoopsPredictor)
+:::
+:::
+
+:::
+
+[See all projects →](projects.qmd)
+
+## Tech Stack
+
+**Languages:** Python, SQL, R, JavaScript  
+**ML & Data:** scikit-learn, XGBoost, pandas, NumPy, NLP, RAG / vector search  
+**Web & Cloud:** React, FastAPI, Streamlit, Firebase, Supabase, AWS Lambda, Vercel  
+**Tools:** Git/GitHub, Jupyter, Google Colab, Quarto
