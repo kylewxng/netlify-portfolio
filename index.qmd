@@ -9,9 +9,9 @@ pagetitle: "Kyle Wong"
 ::: {}
 # Hi, I'm Kyle Wong
 
-[Statistics & Data Science @ UCLA · Aspiring Data Scientist / ML Engineer]{.tagline}
+[Statistics & Data Science @ UCLA · Data Science / Machine Learning]{.tagline}
 
-I build data products and ML-powered apps, from fraud analytics tools to NBA prediction models. I'm a Statistics and Data Science major (Data Science Engineering minor) at UCLA, graduating in 2027, and a former **Data Science Intern at Pacific Life**.
+I build ML and AI tools that people actually use, from fraud-analytics agents to forecasting models and RAG search engines. I'm a Statistics and Data Science major (Data Science Engineering minor) at UCLA, graduating in 2027, and a former **Data Science Intern at Pacific Life**.
 
 ::: {.btn-row}
 [View Projects](projects.qmd){.btn .btn-primary}
@@ -28,9 +28,9 @@ I build data products and ML-powered apps, from fraud analytics tools to NBA pre
 
 ::: {.proj-card}
 ### Courtex
-[RAG]{.tag} [LLMs]{.tag} [FastAPI]{.tag} [React + D3]{.tag}
+[RAG]{.tag} [Llama 3.3]{.tag} [pgvector]{.tag} [AWS Lambda]{.tag}
 
-Ask a question about any 2024-25 NBA play in plain English and get a written breakdown plus a shot chart, powered by pgvector retrieval and Llama 3.3 70B.
+A plain-English search engine over 35,499 NBA plays that returns AI breakdowns in about 5 seconds. A basketball trainer uses it every week for film sessions.
 
 ::: {.links}
 [Live demo →](https://courtex.vercel.app) [Code](https://github.com/kylewxng/courtex)
@@ -41,7 +41,7 @@ Ask a question about any 2024-25 NBA play in plain English and get a written bre
 ### HoopsPredictor
 [XGBoost]{.tag} [Time Series]{.tag} [Streamlit]{.tag}
 
-Predicts NBA player points, rebounds, and assists from 16+ engineered features, about 20–35% better than season-average baselines.
+Predicts NBA player points, rebounds, and assists on 1,600+ games, with 30% lower error than season-average baselines.
 
 ::: {.links}
 [Live app →](https://hoopspredictor.streamlit.app/) [Code](https://github.com/kylewxng/HoopsPredictor)
@@ -52,9 +52,26 @@ Predicts NBA player points, rebounds, and assists from 16+ engineered features, 
 
 [See all projects →](projects.qmd)
 
+## Highlights
+
+::: {.stats}
+::: {.proj-card}
+### ~80%
+Less manual case review time from a multi-agent fraud workflow at Pacific Life
+:::
+::: {.proj-card}
+### 1.6M
+Policies made queryable in plain English through a text-to-SQL agent
+:::
+::: {.proj-card}
+### 1st / ~40
+Overall at Citrus Hack (UC Riverside) with Scenetic
+:::
+:::
+
 ## Tech Stack
 
-**Languages:** Python, SQL, R, JavaScript  
-**ML & Data:** scikit-learn, XGBoost, pandas, NumPy, NLP, RAG / vector search  
-**Web & Cloud:** React, FastAPI, Streamlit, Firebase, Supabase, AWS Lambda, Vercel  
-**Tools:** Git/GitHub, Jupyter, Google Colab, Quarto
+**Languages:** Python, SQL (Postgres, Snowflake), R, Java, C++, JavaScript/TypeScript  
+**Statistics & ML:** Regression, Hypothesis Testing, A/B Testing, scikit-learn, XGBoost, LightGBM, pandas, NumPy  
+**AI & LLMs:** RAG, LangGraph, text-to-SQL agents, multi-agent orchestration  
+**Tools:** Snowflake, dbt, AWS, Docker, Git, CI/CD, Tableau, Streamlit, Jupyter

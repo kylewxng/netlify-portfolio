@@ -50,3 +50,10 @@ $footer-bg: #ffffff;
 }
 
 h2 { border-bottom: none; font-weight: 700; margin-top: 2rem; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1rem 0 2rem;
+  @media (max-width: 640px) { grid-template-columns: 1fr; }
+  .proj-card { text-align: center; &:hover { transform: none; } }
+  h3 { color: $primary; font-size: 2rem; font-weight: 700; margin-bottom: .35rem; }
+  p { color: #4b5563; font-size: .9rem; margin: 0; }
+}
